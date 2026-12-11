@@ -2,6 +2,8 @@
 
 Kenar is a native Windows desktop companion built in Rust. It adds a configurable top bar, an expandable media notch, and an auto-hiding app dock.
 
+[Privacy policy](https://github.com/Farketmezzz/kenar-releases/releases/latest/download/Kenar-Privacy.txt)
+
 **[Download Kenar for Windows x64](https://github.com/Farketmezzz/kenar-releases/releases/latest/download/Kenar-win-x64-Setup.exe)** · [Release notes](https://github.com/Farketmezzz/kenar-releases/releases)
 
 ![Kenar’s compact top bar and centered app dock on the Windows desktop](screenshots/idle.png)
@@ -43,7 +45,7 @@ Choose which screens use Kenar and toggle each component independently.
 ## Install and update
 
 1. Download and run [`Kenar-win-x64-Setup.exe`](https://github.com/Farketmezzz/kenar-releases/releases/latest/download/Kenar-win-x64-Setup.exe).
-2. Press **Ctrl + Alt + K** to open Settings. To check for a new version, go to **Settings → Updates** (`Ayarlar → Güncellemeler`).
+2. Press **Ctrl + Alt + K** to open Settings. To check for a new version, go to **Settings → System → Updates** (`Ayarlar → Sistem → Güncellemeler`).
 
 If Kenar is already running when you launch the installer, press **Ctrl + Alt + Q** to quit it first.
 
